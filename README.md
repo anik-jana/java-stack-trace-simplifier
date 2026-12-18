@@ -86,6 +86,25 @@ All exception descriptions are stored in `errors.json` at the project root. You 
 }
 ```
 
+## Contributing
+
+Contributions are welcome! Whether you want to add new exception explanations to `errors.json`, improve stack trace parsing, or fix bugs, feel free to contribute:
+
+1. **Fork the repository** on GitHub.
+2. **Create a new branch** for your feature or fix:
+   ```bash
+   git checkout -b feat/add-more-exceptions
+   ```
+3. **Make your changes** and ensure all tests pass (`mvn test`).
+4. **Commit your changes** with a clear message:
+   ```bash
+   git commit -m "feat: add explanations for IOException and SQLException"
+   ```
+5. **Push to your branch** and open a **Pull Request**.
+
+If you spot a bug or want to suggest a new feature, please open an [Issue](https://github.com).
+
+
 ## License
 
 Distributed under the [MIT License](LICENSE). See `LICENSE` for more information.
