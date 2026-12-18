@@ -20,7 +20,7 @@ Once running, paste any multi-line Java stack trace and press **Enter** on a bla
 
 | Command | Action |
 | :--- | :--- |
-| `Enter` + `<Paste Stack Trace>` + `Enter` (x2) | Parses the trace, filters noise, and prints the explanation |
+| `<Paste Stack Trace>` + `Enter` (x2) | Parses the trace, filters noise, and prints the explanation |
 | `/clear` | Clears the terminal screen |
 | `/exit`, `/quit`, or `/bye` | Exits the application |
 
