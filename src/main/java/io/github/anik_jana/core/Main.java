@@ -46,8 +46,18 @@ public class Main {
                 continue;
             }
 
-            while (!(line = sc.nextLine()).isEmpty()) {
+            while (true) {
+                if (line.isBlank()) {
+                    break;
+                }
+
                 lines.add(line);
+
+                if (!sc.hasNextLine()) {
+                    break;
+                }
+
+                line = sc.nextLine();
             }
 
             inputValidator = new InputValidator(lines);
