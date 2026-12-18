@@ -1,0 +1,14 @@
+{
+  "ArrayIndexOutOfBoundsException" : "You accessed an array index outside its valid range.",
+  "ArithmeticException" : "You attempted to divide a number by zero.",
+  "ClassCastException" : "You attempted to cast an object to a subclass of which it is not an instance.",
+  "ConcurrentModificationException" : "You tried to modify a collect (like ArrayList) directly while iterating over it using a for-each loop or Iterator.",
+  "IllegalArgumentException" : "You passed an inappropriate or invalid argument to a method.",
+  "IndexOutOfBoundsException" : "You accessed an index outside the valid range.",
+  "InputMismatchException" : "You gave a datatype different to the required datatype.",
+  "NoSuchElementException" : "You accessed an element that does not exist, such as calling next() on an empty Iterator or .get() on an empty Optional.",
+  "NullPointerException" : "You tried to use an object reference that is null.",
+  "NumberFormatException" : "You tried to convert text that is not a valid number.",
+  "UnsupportedOperationException" : "You tried to call a method that is not supported by the object.",
+  "StringIndexOutOfBoundsException" : "You accessed an index from a string outside the valid range."
+}

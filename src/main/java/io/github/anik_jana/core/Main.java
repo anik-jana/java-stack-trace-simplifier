@@ -1,0 +1,79 @@
+package io.github.anik_jana.core;
+
+import io.github.anik_jana.ui.Logo;
+import io.github.anik_jana.ui.Util;
+
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class Main {
+
+    /**
+     * Takes java exception from user and prints its details.
+     */
+    void input() {
+        Scanner sc = new Scanner(System.in);
+        String line;
+
+        InputValidator inputValidator;
+
+        StackTraceParser stackTraceParser = new StackTraceParser();
+
+        ErrorExplanationStore errorExplanationStore = new ErrorExplanationStore();
+        errorExplanationStore.loadFromFile("errors.json");
+
+        Util.printDashes();
+        System.out.println();
+
+        while (true) {
+            ArrayList<String> lines = new ArrayList<>();
+            System.out.println("Enter your error (or \"/exit\" or \"/quit\" or \"/bye\" to exit):");
+            line = sc.nextLine();
+            line = line.trim();
+
+            if (line.equals("/exit") || line.equals("/quit") || line.equals("/bye"))
+                break;
+
+            if (line.equals("/clear")) {
+                // Moves the cursor to the top-left corner (row 1, col 1)
+                // Clears the entire visible screen
+                System.out.print("\033[H\033[2J");
+
+                // forces Java to immediately send any text sitting in its output memory buffer
+                // to the terminal screen
+                // instead of waiting for a newline (\n) or for the buffer to fill up.
+                System.out.flush();
+                continue;
+            }
+
+            while (!(line = sc.nextLine()).isEmpty()) {
+                lines.add(line);
+            }
+
+            inputValidator = new InputValidator(lines);
+
+            if (inputValidator.isInputValid()) {
+                stackTraceParser.getRawStackTrace(lines);
+
+                TraceSimplifier simplifier = new TraceSimplifier(stackTraceParser, errorExplanationStore);
+                simplifier.printExplanation();
+
+                stackTraceParser.clear();
+            } else {
+                Util.printError("\nPlease enter a valid error message!");
+                Util.printDashes();
+            }
+        }
+
+        System.out.println("GoodBye!");
+
+        sc.close();
+    }
+
+    public static void main(String[] args) {
+        Main main = new Main();
+        Logo n = new Logo();
+        n.printLogo();
+        main.input();
+    }
+}
