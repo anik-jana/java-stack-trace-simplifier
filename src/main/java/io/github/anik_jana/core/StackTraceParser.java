@@ -57,7 +57,7 @@ public class StackTraceParser {
         {
             line = lines.get(i);
 
-            if (line.contains("Exception at")) {
+            if (line.contains("Exception at") || line.contains("Exception in")) {
                 exception = line.substring(line.lastIndexOf('.') + 1, line.indexOf(':', line.lastIndexOf('.')));
                 reason = line.substring(line.lastIndexOf(':') + 2);
             }
