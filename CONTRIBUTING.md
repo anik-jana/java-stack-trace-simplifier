@@ -55,7 +55,7 @@ Open an issue with the enhancement label and describe:
 
 ## Pull Request Checklist
 
-• [ ] Code compiles cleanly and mvn test passes without errors
-• [ ] New unit tests are included for new functionality or bug fixes
-• [ ] Changes are focused and do not include unrelated formatting or build artifacts (target/)
-• [ ] README.md or CLI help text is updated if usage or flags changed
+- [ ] Code compiles cleanly and mvn test passes without errors
+- [ ] New unit tests are included for new functionality or bug fixes
+- [ ] Changes are focused and do not include unrelated formatting or build artifacts (target/)
+- [ ] README.md or CLI help text is updated if usage or flags changed
