@@ -39,4 +39,4 @@ build/
 .DS_Store
 
 logs/
-.idea/
+.idea/dependency-reduced-pom.xml
