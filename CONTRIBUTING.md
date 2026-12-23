@@ -43,15 +43,15 @@ Use code with caution.
 ## Reporting Bugs
 
 Before opening a new issue, please search existing issues to avoid duplicates. When filing a bug report, include:
-• Summary: What happened versus what you expected to happen
-• Environment: Your OS, Java version (java -version), and Maven version (mvn -version)
-• Reproduction: The command you ran and a minimal sample input or stack trace (with any private paths or data removed)
+- Summary: What happened versus what you expected to happen
+- Environment: Your OS, Java version (java -version), and Maven version (mvn -version)
+- Reproduction: The command you ran and a minimal sample input or stack trace (with any private paths or data removed)
 
 ## Suggesting Features
 
 Open an issue with the enhancement label and describe:
-• The problem or use case you are trying to solve
-• An example of how the CLI flag, output, or behavior should work
+- The problem or use case you are trying to solve
+- An example of how the CLI flag, output, or behavior should work
 
 ## Pull Request Checklist
 
