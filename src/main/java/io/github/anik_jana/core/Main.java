@@ -20,7 +20,7 @@ public class Main {
         StackTraceParser stackTraceParser = new StackTraceParser();
 
         ErrorExplanationStore errorExplanationStore = new ErrorExplanationStore();
-        errorExplanationStore.loadFromFile("errors.json");
+        errorExplanationStore.loadFromFile("exceptions.json");
 
         Util.printDashes();
         System.out.println();
