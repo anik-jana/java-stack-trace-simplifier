@@ -4,9 +4,9 @@ Thanks for your interest in contributing! Whether you are fixing a bug, improvin
 
 # Prerequisites
 
-• Java: JDK 21 or higher (or your project's target JDK version)
-• Maven: Apache Maven 3.9+ (or ./mvnw if using the Maven Wrapper)
-• Git: For version control and pull requests
+- Java: JDK 21 or higher (or your project's target JDK version)
+- Maven: Apache Maven 3.9+ (or ./mvnw if using the Maven Wrapper)
+- Git: For version control and pull requests
 
 ## How to Contribute
 
