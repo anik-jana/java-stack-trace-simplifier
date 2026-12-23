@@ -20,10 +20,16 @@ public class Util {
         System.out.print(BLUE);
     }
 
+    /** 
+     * Changes terminal text color from any color to white.
+     */
     public static void change2Normal() {
         System.out.print(WHITE);
     }
 
+    /**
+     * Displays error message in red color.
+     */
     public static void printError(String error) {
         System.out.println(RED + error + WHITE);
     }
