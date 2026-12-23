@@ -50,19 +50,19 @@ Line no.: 37
 Clone the project
 
 ```bash
-  git clone https://github.com/anik-jana/java-stack-trace-simplifier.git
+git clone https://github.com/anik-jana/java-stack-trace-simplifier.git
 ```
 
 Go to the project directory
 
 ```bash
-  cd java-stack-trace-simplifier
+cd java-stack-trace-simplifier
 ```
 
 Build the project with Maven
 
 ```bash
-  mvn clean compile
+mvn clean compile
 ```
 
 Run the interactive CLI
@@ -77,7 +77,7 @@ mvn exec:java -Dexec.mainClass="io.github.anik_jana.core.Main"
 To run the JUnit 5 test suite (`ErrorExplanationStoreTest` and `InputValidatorTest`), run:
 
 ```bash
-  mvn test
+mvn test
 ```
 
 ## Customizing Error Explanations
