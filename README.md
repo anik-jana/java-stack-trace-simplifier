@@ -8,7 +8,7 @@
 ## Features
 
 - **Noise Filtering:** Strips out repetitive framework and JVM internal stack frames to surface your application code first.
-- **Plain-English Explanations:** Matches exception types against `errors.json` via `ErrorExplanationStore` to explain *why* the error happened and how to fix it.
+- **Plain-English Explanations:** Matches exception types against `exceptions.json` via `ErrorExplanationStore` to explain *why* the error happened and how to fix it.
 - **Input Validation:** Safeguards against empty, malformed, or non-stack-trace inputs (`InputValidator`).
 - **Structured Logging:** Built-in logging support configured via `logback.xml`.
 - **Unit Tested:** Includes automated JUnit test coverage for input validation and error lookup logic.
@@ -33,7 +33,7 @@ Exception in thread "main" java.lang.ArithmeticException: / by zero
 	at io.github.anik_jana.core.Main.main(Main.java:49)
 ```
 
-**Matched Explanation (from `errors.json`):**
+**Matched Explanation (from `exceptions.json`):**
 > **ArithmeticException:** You attempted to divide a number by zero.
 
 **Output:**
@@ -68,7 +68,7 @@ Build the project with Maven
 Run the interactive CLI
 
 ```bash
-  mvn exec:java -Dexec.mainClass="io.github.anik_jana.core.Main"
+mvn exec:java -Dexec.mainClass="io.github.anik_jana.core.Main"
 ```
 
 
@@ -82,7 +82,7 @@ To run the JUnit 5 test suite (`ErrorExplanationStoreTest` and `InputValidatorTe
 
 ## Customizing Error Explanations
 
-All exception descriptions are stored in `errors.json` at the project root. You can add new Java exceptions or customize existing messages without recompiling the code:
+All exception descriptions are stored in `exceptions.json` at the project root. You can add new Java exceptions or customize existing messages without recompiling the code:
 
 ```json
 {
