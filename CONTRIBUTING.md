@@ -1,14 +1,14 @@
-Contributing
+# Contributing
 
 Thanks for your interest in contributing! Whether you are fixing a bug, improving documentation, or suggesting a new feature, your help is appreciated.
 
-Prerequisites
+# Prerequisites
 
 • Java: JDK 21 or higher (or your project's target JDK version)
 • Maven: Apache Maven 3.9+ (or ./mvnw if using the Maven Wrapper)
 • Git: For version control and pull requests
 
-How to Contribute
+## How to Contribute
 
 1. Fork the repository on GitHub and clone your fork locally:
 ```bash
@@ -40,20 +40,20 @@ git push origin fix/short-description
 ```
 Use code with caution.
 
-Reporting Bugs
+## Reporting Bugs
 
 Before opening a new issue, please search existing issues to avoid duplicates. When filing a bug report, include:
 • Summary: What happened versus what you expected to happen
 • Environment: Your OS, Java version (java -version), and Maven version (mvn -version)
 • Reproduction: The command you ran and a minimal sample input or stack trace (with any private paths or data removed)
 
-Suggesting Features
+## Suggesting Features
 
 Open an issue with the enhancement label and describe:
 • The problem or use case you are trying to solve
 • An example of how the CLI flag, output, or behavior should work
 
-Pull Request Checklist
+## Pull Request Checklist
 
 • [ ] Code compiles cleanly and mvn test passes without errors
 • [ ] New unit tests are included for new functionality or bug fixes
