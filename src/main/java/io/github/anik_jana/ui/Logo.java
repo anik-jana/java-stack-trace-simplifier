@@ -1,7 +1,7 @@
 package io.github.anik_jana.ui;
 
 /**
- * This class just pro
+ * This class is just for displaying the name of the tool
  */
 public class Logo {
     public void printLogo() {
