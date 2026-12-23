@@ -34,10 +34,16 @@ Exception in thread "main" java.lang.ArithmeticException: / by zero
 ```
 
 **Matched Explanation (from `errors.json`):**
-> **ArrayIndexOutOfBoundsException:** You accessed an array index outside its valid range.  
-> **ClassCastException:** You attempted to cast an object to a subclass of which it is not an instance.  
-> **IllegalArgumentException:** You passed an inappropriate or invalid argument to a method.
+> **ArithmeticException:** You attempted to divide a number by zero.
 
+**Output:**
+```text
+Exception: ArithmeticException
+Reason: / by zero
+Explanation: You attempted to divide a number by zero.
+Class Name: Main.java
+Line no.: 37
+```
 
 ## Run Locally
 
