@@ -11,34 +11,38 @@ Thanks for your interest in contributing! Whether you are fixing a bug, improvin
 ## How to Contribute
 
 1. Fork the repository on GitHub and clone your fork locally:
+   
 ```bash
 git clone https://github.com/anik-jana/java-stack-trace-simplifier.git
 cd java-stack-trace-simplifier
 ```
-Use code with caution.
+
 2. Create a branch from main for your change:
+   
 ```bash
 git checkout -b fix/short-description
 ```
-Use code with caution.
+
 Use fix/... for bug fixes, feat/... for new features, and docs/... for documentation updates.
 4. Make your changes and keep them focused on a single issue or feature.
 5. Build and run tests locally to verify everything passes:
+
 ```bash
 mvn clean test
 ```
-Use code with caution.
+
 6. Commit your changes with a clear, present-tense message (for example, Handle empty stack trace input):
+   
 ```bash
 git add .
 git commit -m "Describe your change here"
 ```
-Use code with caution.
+
 7. Push your branch to your fork and open a Pull Request against main:
+   
 ```bash
 git push origin fix/short-description
 ```
-Use code with caution.
 
 ## Reporting Bugs
 
