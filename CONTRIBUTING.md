@@ -23,22 +23,24 @@ cd java-stack-trace-simplifier
 git checkout -b fix/short-description
 ```
 
-Use fix/... for bug fixes, feat/... for new features, and docs/... for documentation updates.
-4. Make your changes and keep them focused on a single issue or feature.
-5. Build and run tests locally to verify everything passes:
+3. Use fix/... for bug fixes, feat/... for new features, and docs/... for documentation updates.
+
+5. Make your changes and keep them focused on a single issue or feature.
+
+6. Build and run tests locally to verify everything passes:
 
 ```bash
 mvn clean test
 ```
 
-6. Commit your changes with a clear, present-tense message (for example, Handle empty stack trace input):
+7. Commit your changes with a clear, present-tense message (for example, Handle empty stack trace input):
    
 ```bash
 git add .
 git commit -m "Describe your change here"
 ```
 
-7. Push your branch to your fork and open a Pull Request against main:
+8. Push your branch to your fork and open a Pull Request against main:
    
 ```bash
 git push origin fix/short-description
