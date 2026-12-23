@@ -10,7 +10,7 @@ class ErrorExplanationStoreTest {
 
     @BeforeEach
     void setup() {
-        errorExplanationStore.loadFromFile("errors.json");
+        errorExplanationStore.loadFromFile("exceptions.json");
     }
 
     @Test
