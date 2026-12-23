@@ -11,8 +11,8 @@ Prerequisites
 How to Contribute
 
 1. Fork the repository on GitHub and clone your fork locally:bash
-git clone https://github.com<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/anik-jana/java-stack-trace-simplifier.git
+cd java-stack-trace-simplifier
 Use code with caution.
 2. Create a branch from main for your change:bash
 git checkout -b fix/short-description
