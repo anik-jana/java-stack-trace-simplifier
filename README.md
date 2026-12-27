@@ -68,7 +68,7 @@ mvn clean compile
 Run the interactive CLI
 
 ```bash
-mvn exec:java -Dexec.mainClass="io.github.anik_jana.core.Main"
+mvn -q exec:java -Dexec.mainClass="io.github.anik_jana.core.Main"
 ```
 
 
