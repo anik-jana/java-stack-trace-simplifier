@@ -38,11 +38,16 @@ Exception in thread "main" java.lang.ArithmeticException: / by zero
 
 **Output:**
 ```text
-Exception: ArithmeticException
-Reason: / by zero
-Explanation: You attempted to divide a number by zero.
-Class Name: Main.java
-Line no.: 37
+🔴 Exception: ArithmeticException
+☕ Reason: / by zero
+
+💡 Explanation: You attempted to divide a number by zero.
+
+📍 Location:
+   Package Name: io.github.anik_jana.core
+   Class Name: Main
+   Method Name: input
+   Line no.: 37
 ```
 
 ## Run Locally
