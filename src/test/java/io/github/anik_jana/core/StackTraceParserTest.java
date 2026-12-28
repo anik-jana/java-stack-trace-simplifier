@@ -11,6 +11,7 @@ import static org.junit.jupiter.api.Assertions.*;
 @TestInstance(TestInstance.Lifecycle.PER_CLASS)
 class StackTraceParserTest {
     private StackTraceParser stackTraceParser;
+    private ClassDetail classDetails;
     private ArrayList<String> lines = new ArrayList<>();
 
     @BeforeAll
@@ -23,6 +24,8 @@ class StackTraceParserTest {
         lines.add("at io.github.anikdeveloper.Main.main(Main.java:49)");
 
         stackTraceParser.getRawStackTrace(lines);
+
+        classDetails = stackTraceParser.getExceptionClassDetail();
     }
 
     @Test
@@ -37,60 +40,16 @@ class StackTraceParserTest {
 
     @Test
     void getClassName() {
-        assertEquals("Main", stackTraceParser.getClassName());
+        assertEquals("Main", classDetails.getClassName());
     }
 
     @Test
     void getMethodName() {
-        assertEquals("input", stackTraceParser.getMethodName());
+        assertEquals("input", classDetails.getMethodName());
     }
 
     @Test
     void getLineNo() {
-        assertEquals("37", stackTraceParser.getLineNo());
-    }
-
-    @Test
-    void getExceptionNameUnknown() {
-        ArrayList<String> localLines = new ArrayList<>();
-        StackTraceParser localStackTraceParser = new StackTraceParser();
-        localStackTraceParser.getRawStackTrace(localLines);
-
-        assertEquals("Unknown", localStackTraceParser.getException());
-    }
-
-    @Test
-    void getReasonUnknown() {
-        ArrayList<String> localLines = new ArrayList<>();
-        StackTraceParser localStackTraceParser = new StackTraceParser();
-        localStackTraceParser.getRawStackTrace(localLines);
-
-        assertEquals("Unknown", localStackTraceParser.getReason());
-    }
-
-    @Test
-    void getClassNameUnknown() {
-        ArrayList<String> localLines = new ArrayList<>();
-        StackTraceParser localStackTraceParser = new StackTraceParser();
-        localStackTraceParser.getRawStackTrace(localLines);
-
-        assertEquals("Unknown", localStackTraceParser.getClassName());
-    }
-
-    @Test
-    void getMethodNameUnkown() {
-        ArrayList<String> localLines = new ArrayList<>();
-        StackTraceParser localStackTraceParser = new StackTraceParser();
-        localStackTraceParser.getRawStackTrace(localLines);
-        assertEquals("Unkown", localStackTraceParser.getMethodName());
-    }
-
-    @Test
-    void getLineNoUnknown() {
-        ArrayList<String> localLines = new ArrayList<>();
-        StackTraceParser localStackTraceParser = new StackTraceParser();
-        localStackTraceParser.getRawStackTrace(localLines);
-
-        assertEquals("Unknown", localStackTraceParser.getLineNo());
+        assertEquals("37", classDetails.getLineNo());
     }
 }

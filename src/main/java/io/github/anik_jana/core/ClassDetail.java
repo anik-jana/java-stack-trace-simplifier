@@ -28,7 +28,7 @@ public class ClassDetail {
      * @return the current method name in which the exception occured.
      */
     public String getMethodName() {
-        return (methodName != null) ? methodName : "Unkown";
+        return (methodName != null) ? methodName : "Unknown";
     }
 
     /**
