@@ -28,7 +28,12 @@ public class Main {
         while (true) {
             ArrayList<String> lines = new ArrayList<>();
             System.out.println("Enter your error (or \"/exit\" or \"/quit\" or \"/bye\" to exit):");
+            Util.change2BrightRed();
+
             line = sc.nextLine();
+
+            Util.change2Normal();
+
             line = line.trim();
 
             if (line.equals("/exit") || line.equals("/quit") || line.equals("/bye"))
@@ -57,7 +62,9 @@ public class Main {
                     break;
                 }
 
+                Util.change2BrightRed();
                 line = sc.nextLine();
+                Util.change2Normal();
             }
 
             inputValidator = new InputValidator(lines);
@@ -65,15 +72,17 @@ public class Main {
             if (inputValidator.isInputValid()) {
                 stackTraceParser.getRawStackTrace(lines);
 
-                TraceSimplifier simplifier = new TraceSimplifier(stackTraceParser, errorExplanationStore);
-                simplifier.printExplanation();
+                SimplifiedDisplayer simplifiedDisplayer = new SimplifiedDisplayer(stackTraceParser, errorExplanationStore);
+                simplifiedDisplayer.printExplanation();
 
                 stackTraceParser.clear();
             } else {
-                Util.printError("\nPlease enter a valid error message!");
+                Util.printError("\n⚠️ Please enter a valid error message❗❗❗");
                 Util.printDashes();
             }
         }
+
+        Util.change2Normal();
 
         System.out.println("GoodBye!");
 
@@ -81,6 +90,9 @@ public class Main {
     }
 
     public static void main(String[] args) {
+        // CLI always outputs UTF-8 regardless of how Maven runs it
+        System.setOut(new java.io.PrintStream(System.out, true, java.nio.charset.StandardCharsets.UTF_8));
+
         Main main = new Main();
         Logo n = new Logo();
         n.printLogo();

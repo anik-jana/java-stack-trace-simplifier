@@ -37,7 +37,12 @@ class StackTraceParserTest {
 
     @Test
     void getClassName() {
-        assertEquals("Main.java", stackTraceParser.getClassName());
+        assertEquals("Main", stackTraceParser.getClassName());
+    }
+
+    @Test
+    void getMethodName() {
+        assertEquals("input", stackTraceParser.getMethodName());
     }
 
     @Test
@@ -70,6 +75,14 @@ class StackTraceParserTest {
         localStackTraceParser.getRawStackTrace(localLines);
 
         assertEquals("Unknown", localStackTraceParser.getClassName());
+    }
+
+    @Test
+    void getMethodNameUnkown() {
+        ArrayList<String> localLines = new ArrayList<>();
+        StackTraceParser localStackTraceParser = new StackTraceParser();
+        localStackTraceParser.getRawStackTrace(localLines);
+        assertEquals("Unkown", localStackTraceParser.getMethodName());
     }
 
     @Test

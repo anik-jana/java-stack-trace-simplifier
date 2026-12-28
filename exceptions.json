@@ -10,5 +10,6 @@
   "NullPointerException" : "You tried to use an object reference that is null.",
   "NumberFormatException" : "You tried to convert text that is not a valid number.",
   "UnsupportedOperationException" : "You tried to call a method that is not supported by the object.",
-  "StringIndexOutOfBoundsException" : "You accessed an index from a string outside the valid range."
+  "StringIndexOutOfBoundsException" : "You accessed an index from a string outside the valid range.",
+  "IllegalStateException" : "You accessed a method at an illegal or inappropriate time."
 }
